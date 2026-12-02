@@ -56,10 +56,10 @@ in {
   };
   huggingface-hub = wheel {
     pname = "huggingface_hub";
-    version = "1.32.0";
+    version = "1.33.0";
     source = {
       python = "py3";
-      sha256 = "b0c7c80561969d9cdacdd55fce67ba9584cca0b9d4ea80957a3a5c1445fac5c8";
+      sha256 = "04e434b06e100eddbce9a6e817d72693a7884b10a79bd67ab48080d5c07eb899";
     };
     dependencies = with pySelf; [
       click filelock fsspec hf-xet httpx packaging pyyaml tqdm typing-extensions
@@ -68,20 +68,20 @@ in {
   };
   accelerate = wheel {
     pname = "accelerate";
-    version = "1.15.0";
+    version = "1.16.0";
     source = {
       python = "py3";
-      sha256 = "97eacca0b73e45cb867dbf8c5d5d4dc32219544300e0c8992c7334dc2ef33cec";
+      sha256 = "180885b6d7b05a19dc2dd6f722c5ce930f615e81e9e5f79d3ca910ddb9e6859e";
     };
     dependencies = with pySelf; [ numpy packaging psutil pyyaml torch huggingface-hub safetensors ];
     imports = [ "accelerate" ];
   };
   peft = wheel {
     pname = "peft";
-    version = "0.21.0";
+    version = "0.22.0";
     source = {
       python = "py3";
-      sha256 = "b64eb75fd9dece7401c70e675b8d9de024993b70483691b41c62876f0c7809b7";
+      sha256 = "397f09710e3e1b6ad730211468839aa271732b51a50e99d4f44f2a6e8d9a9f0b";
     };
     dependencies = with pySelf; [
       numpy packaging psutil pyyaml torch transformers tqdm accelerate safetensors huggingface-hub

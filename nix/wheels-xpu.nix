@@ -63,53 +63,53 @@ let
     # ---- Intel oneAPI / SYCL runtime ----
     {
       name = "intel_cmplr_lib_rt";
-      url = "https://files.pythonhosted.org/packages/5b/f4/c59236000ce3a470bfcae4053ad96e97c3c9febf2b38e5487046b7f4505f/intel_cmplr_lib_rt-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-jgAqr4l0HeO0JL2tUc5g6tIcyPTe6XD8y6iO48hFaS0=";
+      url = "https://files.pythonhosted.org/packages/1c/8c/9f5dfc4f9f29c5c2be75d602523535a83d371a0e2de405561f56e4661e64/intel_cmplr_lib_rt-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-8NJhD6/Lu1tP4NeIPN+wQNrB1P0Er5K6Xgg86gs2TEA=";
     }
     {
       name = "intel_cmplr_lib_ur";
-      url = "https://files.pythonhosted.org/packages/8e/06/da0fcd62ee4672489ede80f322eec61b48a38695b0a5072d6d1075b37197/intel_cmplr_lib_ur-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-dLZKzoJ3sDGqNjKNyPh/f5WabKTaW2jGmSPTcoPgFmQ=";
+      url = "https://files.pythonhosted.org/packages/d3/9c/796be24918e09a1318cb8a09b54130e7f0fe602054ec43e7d71bafa812c8/intel_cmplr_lib_ur-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-W0Vp7Mx0G8nMurlaaN8WyYX3QDS9rEal4dyrzAy7v6U=";
     }
     {
       name = "intel_cmplr_lic_rt";
-      url = "https://files.pythonhosted.org/packages/2a/9c/cfdfb3429b32fbd2bed7a9bcce2989efa329ca1b87b70e03bc9170650512/intel_cmplr_lic_rt-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-7J98SVvaj10mBEIFaAjudc9MGhRZEM6Zng6JZNeM4bo=";
+      url = "https://files.pythonhosted.org/packages/31/dd/7afec68515fe515885ab9fb7af50211306b3655e7b55eecec38149d93f5c/intel_cmplr_lic_rt-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-ZNhhp06Alvc1xdvfZ70K0YWM/CYFEkBUQllkoww6u0o=";
     }
     {
       name = "intel_opencl_rt";
-      url = "https://files.pythonhosted.org/packages/24/ac/08bb51b090cc1dc3ab24567901610b33d5495c76194e6714e26a2c66390a/intel_opencl_rt-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-sokbam80fyHSqfDocvuX4a70B7TDRxRRaZTdiE6l4Z4=";
+      url = "https://files.pythonhosted.org/packages/3f/fd/4264085f9b0cfc0d84c151ffdfb78aa3ade227cd35d14b9a8fae6a08e123/intel_opencl_rt-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-xsnjOc4YZdWOVwAFQavSUT25R2v0irzBFrfP0Nz7c3c=";
     }
     {
       name = "intel_openmp";
-      url = "https://files.pythonhosted.org/packages/72/23/60aeb428e6b1fb34fb81d4970d91ff8b5deeeeb446e1628bd78f9e3d1f8b/intel_openmp-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-5oh/cBt9IyPtFHAIiTua8i5RGqqX4PycN+uL4kpTZrA=";
+      url = "https://files.pythonhosted.org/packages/15/1d/d35b51b466e85d21c4e92f5e0cbbebe81450779bd6d3e0d6e3ae78b1c3aa/intel_openmp-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-PV/zf3f8ZQC/LxXWbw18Ci3UvaJtVjlurYD3FAs7v38=";
     }
     {
       name = "intel_pti";
-      url = "https://files.pythonhosted.org/packages/46/d4/48737239235707852fef380005f53405740b08dc5f3700c72e5b43946452/intel_pti-1.0.1-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-TnrZ6VXS2tjkHNldIuirHkdrri5uNR8Oi0ZT/nerLgw=";
+      url = "https://files.pythonhosted.org/packages/2d/28/c11373a7c993a08736629fb6790ba87a23a2cb44a825133c7b2eac860992/intel_pti-1.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-IAblW9/8Djfwyfto/vjz5Pht0AF5a84e7GgzLXmcje4=";
     }
     {
       name = "intel_sycl_rt";
-      url = "https://files.pythonhosted.org/packages/5b/9d/b183c4bdc59921b0e15006fb301b278d998abd5dc803051478de32da3476/intel_sycl_rt-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-yPSueHwzTWpItmUUsqwpx7tK7d4pOci6Yec3DKdI/OY=";
+      url = "https://files.pythonhosted.org/packages/bb/6d/542cff41518332964d16605a71e4fb55ad0900de5c00f9112b2079ef02cb/intel_sycl_rt-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-tgGBlgSQLgsafpxOSpkzIJbPUmNObCxAfwO0LwjfC7A=";
     }
     {
       name = "mkl";
-      url = "https://files.pythonhosted.org/packages/61/da/4921e17b1f455f7fed30d5cc0964f3289eee6a6cb03cdf7d5e20c14bd025/mkl-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-TVomRJgYqK69SyqvaykYMeaR+c90sVLfSbmc9Iu9U2A=";
+      url = "https://files.pythonhosted.org/packages/79/bb/558b5279eaf1e830371d061c52dc81ed21fd15e15cb3bde14db00d8e7477/mkl-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-2mpNIpISvRCJKf6rkX4lC77XATILhP3sR2duMTxOYVI=";
     }
     {
       name = "oneccl";
-      url = "https://files.pythonhosted.org/packages/1c/c0/54bf02d28010584627de21af467ee34026e231528e5141069080805076d4/oneccl-2022.1.1-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-6HetNyDo1t1F1xzwXdnWXmb1o4wJAAifFUJWnkNRLng=";
+      url = "https://files.pythonhosted.org/packages/c4/07/6095522daaf23a24dafc4f32d4765da185d2340e6ab129fddc5b78897ddd/oneccl-2022.2.3-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-lujitczAidipw8lE20TDFF3HjiUoIhGw0NXpDDpwO7E=";
     }
     {
       name = "oneccl_devel";
-      url = "https://files.pythonhosted.org/packages/d5/c1/a62b38dec8add789fae282fcdaaebbb1bf55db32922fcd2fb42f8523cdc1/oneccl_devel-2022.1.1-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-oIi6Z6NhC9tiG4IzWVPOtL2mW4EUajBqG7PGTkfUdzU=";
+      url = "https://files.pythonhosted.org/packages/f8/c0/49a8922763159ea2f0b4e797de21df2fc3f32e1186af8b593118e13d1bbe/oneccl_devel-2022.2.3-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-0/9Sp9z3oG+OjfCWulae20PRU7uqUSuXsygRAYLCoO8=";
     }
     {
       name = "onemkl_license";
@@ -118,58 +118,58 @@ let
     }
     {
       name = "onemkl_sycl_blas";
-      url = "https://files.pythonhosted.org/packages/d6/c5/94ce322721013c42578398846e57da4273d1f8e48ab1e49ad311a418d36e/onemkl_sycl_blas-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-Ip3RlGK0pYjBVupzvOKf6vDpZDTXl6m644qJaU/EZJM=";
+      url = "https://files.pythonhosted.org/packages/0a/76/7707f6b7a649b5b9639f0d83772d5df184ce31dd9de763ddce4635194504/onemkl_sycl_blas-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-wZgNkfKEBKf7ksjxKVOME/PyTZ5WNIrCqX1jNdlXEl8=";
     }
     {
       name = "onemkl_sycl_dft";
-      url = "https://files.pythonhosted.org/packages/71/60/80d4fa8e4e100f290572cf99856e067195fb9d22a7f462b8e0993833c526/onemkl_sycl_dft-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-cb00+MJbaGmkQKAerdJ0MVFgG/LQEbAcESBuyB9t6As=";
+      url = "https://files.pythonhosted.org/packages/a7/41/75580615b48722ff97695f60034cb27594638a3515723c87dbc6db73fe93/onemkl_sycl_dft-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-EfKhHzXxKgHVvudsLvbduYbWnIC+/t1qJoCNiJ2C8Es=";
     }
     {
       name = "onemkl_sycl_lapack";
-      url = "https://files.pythonhosted.org/packages/0c/ee/9058fe036b82bc742adb6280574502da2a8c70364a945829579fd3dd8084/onemkl_sycl_lapack-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-l/82JvmUY+UHNKhQNO0sp2VgG1xdOwVgaV2nrsC09ik=";
+      url = "https://files.pythonhosted.org/packages/22/df/06d4e2e4a0b6a5787b6fcfd863aeb9c9d9bb7333de9388448ee0cc0cd9b4/onemkl_sycl_lapack-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-g4F0fvRIb8iCtxMISxrfg6DlUovDNczX/pxHmhfWU7w=";
     }
     {
       name = "onemkl_sycl_rng";
-      url = "https://files.pythonhosted.org/packages/f0/3c/4ee5d31e04539d1acd0a1acd3ddf722db570ac8c381d5bc2a9a197e31ca7/onemkl_sycl_rng-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-bSTuedotf+OLmd/fPDbjny3Hlr4KtcR3o+bRwkTtXM0=";
+      url = "https://files.pythonhosted.org/packages/4b/97/3c06c7afe1d850cf80f41b7784aa902f8230237c57b42831a6a77994da50/onemkl_sycl_rng-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-DGojHn9cS3EzuOuJVBF8i4el/zbhMtIy9B3av+iwJNk=";
     }
     {
       name = "onemkl_sycl_sparse";
-      url = "https://files.pythonhosted.org/packages/83/af/416bc19b3488129975a9bd1dbdb8bbe9340a49a802c1e24db6728e233359/onemkl_sycl_sparse-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-UOb+LNkBCQ1HP8VyABz6XA0ABxkDZ0XjpMlep0sy+cw=";
+      url = "https://files.pythonhosted.org/packages/f3/49/7ea15e6d3d0782bb75dc24018f626709684af4af0487ed42b04f2c42f583/onemkl_sycl_sparse-2026.2.2-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-3T5WX3EjYcdKnux2VrJP3+xhDO1PCKl2zYmi+016F4A=";
     }
     {
       name = "impi_rt";
-      url = "https://files.pythonhosted.org/packages/0e/88/a4f4392dcf96a33e53348584f0935f800292e96d093da298fcb8088ae9dd/impi_rt-2021.18.1-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-UcqJweZOYNhqfUCn1hJDErpjqvwD+2qswUCzxmNx2BQ=";
+      url = "https://files.pythonhosted.org/packages/5f/cc/dbf8e222c9039e5a2f47a72f0459c68a28db8ac90de42cffbcdaa1ca5e1c/impi_rt-2021.19.3-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-LEqktH9AcaHSCX+1q4JN9RtJ1m1l2cx+inATxC4g6z0=";
     }
     {
       name = "dpcpp_cpp_rt";
-      url = "https://files.pythonhosted.org/packages/7e/98/20fffd109174139f7dc5a3413ffca0d71e0ea0837b5d7b62b634aa44ad3d/dpcpp_cpp_rt-2026.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-nnBY3t8YycyOW6/1ltxs8MUygH86WTS2DpW+L2nuQBQ=";
+      url = "https://files.pythonhosted.org/packages/76/30/c2d7ebea3b44d9831974065e96ae4bb1e1199697d5a4913a9203807b91b7/dpcpp_cpp_rt-2026.2.1-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-m09jOnzlW+PBkGiKJ/x+fSiJVNg06/8FlzV6A0Sd1/E=";
     }
     {
       name = "tcmlib";
-      url = "https://files.pythonhosted.org/packages/60/24/aa409bb20703acc70cf4d3bc620a55c789639c2995b2667fb44ae7236ec9/tcmlib-1.5.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-nXwBz/Narpv1OQtiBoDr3xCn0hHCLWSIonoClQLn0Ko=";
+      url = "https://files.pythonhosted.org/packages/a4/95/d2616129c971d989c1f5ec2ea697a6885165570c69d9fa50bfbde8195d26/tcmlib-1.6.0-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-RsJJGYi/0YxHM+6wispqOGcGpJe5LMUdFV833eoAPBQ=";
     }
     {
       name = "tbb";
-      url = "https://files.pythonhosted.org/packages/25/0c/0266c71e3fa50a71db5ce8a1d0807863df3215c5f7b5fe7c98b257561138/tbb-2023.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-ZK01JBxzallUmPU0Or7I6qogPp/g29v0uG03xaOrHZw=";
+      url = "https://files.pythonhosted.org/packages/59/fd/8ca476c7b2513b1e64e08d3f5404c8ed19b34d0213000b5e23b3a91676c2/tbb-2023.2.0-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-fYBhW26XDxFnH6BbbqqUg6yGT7/lJawoAnGnizeHC3w=";
     }
     {
       name = "umf";
-      url = "https://files.pythonhosted.org/packages/c4/72/2e0182f4e6a727a15d0a8a99a82182a4f5bdec1a4f5767acfd2abdc72070/umf-1.1.0-py2.py3-none-manylinux_2_28_x86_64.whl";
-      hash = "sha256-VnFSxe5rjhbMVrKaipprkY3h/r+Jh39x6i6CR+85/DI=";
+      url = "https://files.pythonhosted.org/packages/e9/98/4df9fdfac2af58f63652936c6f90c4dbf7c237f6aed2c4310c9583e177b0/umf-1.2.0-py2.py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-I40Yb92enA/hSJ2pWxmwt5BF/ibEqpi9CgIqKjYDwZU=";
     }
     {
       name = "pyzes";
-      url = "https://files.pythonhosted.org/packages/74/46/90e1741b3926e3b8590dfaa819439891865568fc5c90a0f5596b76ee6bff/pyzes-0.1.2-py3-none-any.whl";
-      hash = "sha256-VjhoQ5kEmUBBQHGvr/+R7ofxiAdFezyw0xzV1aC32yM=";
+      url = "https://files.pythonhosted.org/packages/f0/4a/7f074f7c21b680d1913959029b0d2ab1768bc52df50d81388d992f2f9302/pyzes-0.1.5-py3-none-any.whl";
+      hash = "sha256-zedyUg3ZDEAvuJzp2wPteMCUioZwrx5EH9EG6Pxc4C0=";
     }
 
     # ---- triton-xpu ----

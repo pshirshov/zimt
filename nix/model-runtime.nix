@@ -46,12 +46,12 @@ in {
   };
   typer = wheel {
     pname = "typer";
-    version = "0.27.2";
+    version = "0.29.3";
     source = {
       python = "py3";
-      sha256 = "b3a5fc4342d5fc8fda8fc3010b1cf117e9249aab7fae800c2eff62fd3842d97d";
+      sha256 = "1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c";
     };
-    dependencies = with pySelf; [ shellingham rich annotated-doc ];
+    dependencies = with pySelf; [ shellingham rich annotated-doc pydantic ];
     imports = [ "typer" ];
   };
   huggingface-hub = wheel {

@@ -88,16 +88,6 @@ in {
     ];
     imports = [ "peft" ];
   };
-  pyelftools = wheel {
-    pname = "pyelftools";
-    version = "0.33";
-    source = {
-      python = "py3";
-      sha256 = "f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036";
-    };
-    dependencies = [];
-    imports = [ "elftools" ];
-  };
   # Use the same release wheel exercised by the XPU checks, without rebuilding
   # nixpkgs's CPU-only torch just to run safetensors's upstream check suite.
   safetensors = pySelf.buildPythonPackage rec {

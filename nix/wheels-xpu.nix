@@ -179,16 +179,16 @@ let
       hash = "sha256-h5sCcwTmF5EanYcopMwOMVEvPMuv3NB9ulc73WDPsIU=";
     }
 
-    # ---- torch + torchvision (cp313, +xpu) ----
+    # ---- torch + torchvision (+xpu; torch is cp313, torchvision py3-none) ----
     {
       name = "torch";
-      url = "https://download-r2.pytorch.org/whl/xpu/torch-2.14.0%2Bxpu-cp313-cp313-manylinux_2_28_x86_64.whl";
-      hash = "sha256-WvZeKJZY9wmnqvJqwTw/qRQ3NHvzkfTZu9W6jELSJ64=";
+      url = "https://download-r2.pytorch.org/whl/xpu/torch-2.14.1%2Bxpu-cp313-cp313-manylinux_2_28_x86_64.whl";
+      hash = "sha256-KViVg3vhs0oPUT4Y4LygC+soqF2u5z7CdzSoZt2WyjE=";
     }
     {
       name = "torchvision";
-      url = "https://download-r2.pytorch.org/whl/xpu/torchvision-0.29.0%2Bxpu-cp313-cp313-manylinux_2_28_x86_64.whl";
-      hash = "sha256-tomSJct+QdsJSzLXyN+KFbOeWnU4eXad6afiYuRTC3Y=";
+      url = "https://download-r2.pytorch.org/whl/xpu/torchvision-0.29.2%2Bxpu-py3-none-manylinux_2_28_x86_64.whl";
+      hash = "sha256-sVKV8DlTgPHEYDFeEWVIr7ZuHdqqXuKGLMy9zRGbjHs=";
     }
   ];
 

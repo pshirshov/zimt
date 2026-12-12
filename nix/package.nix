@@ -174,11 +174,11 @@ let
   # binaries in the same wheel would require unrelated runtime libraries.
   bitsandbytesXpu = pyPkgs.buildPythonPackage {
     pname = "bitsandbytes";
-    version = "0.50.2";
+    version = "0.51.0";
     format = "wheel";
     src = fetchurl {
-      url = "https://files.pythonhosted.org/packages/a5/6e/e4e8b75716dbe5e50964f070266e06f4e6806ce051bfb97f52ee162b9310/bitsandbytes-0.50.2-py3-none-manylinux_2_24_x86_64.whl";
-      sha256 = "55348a9a4a21bfd99cf8c7b32fe67b4030ae5c2a05738e03c1747f65fa6ec283";
+      url = "https://files.pythonhosted.org/packages/e8/15/89ced4ff66a257326286e1bc0e95066d880fb468c3d376dbbec6300745bf/bitsandbytes-0.51.0-py3-none-manylinux_2_24_x86_64.whl";
+      sha256 = "9ba3e1fdb5744408447501cdd47f65a348fe32701f4e93dc15e4896bff678fe4";
     };
     nativeBuildInputs = [ autoPatchelfHook ];
     buildInputs = [ stdenv.cc.cc.lib ] ++ xpuWheels;

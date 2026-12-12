@@ -17,7 +17,6 @@
 , makeWrapper
 , fetchurl
 , fetchPypi
-, fetchFromGitHub
 , stdenv
 , autoPatchelfHook
 , unzip
@@ -110,17 +109,16 @@ let
                           pyPkgs.accelerate pyPkgs.accelerate
                           pyPkgs.accelerate pyPkgs.accelerate;
 
-  # Qwen-Image 2.1 requires unreleased Diffusers code. Keep pyproject.toml
-  # on this exact revision; Krea 2 and Ideogram 4 are included here too.
-  diffusersFromGit = pyPkgs.buildPythonPackage rec {
+  # Qwen-Image 2.1, Krea 2 and Ideogram 4 are all released in 0.43.0, so the
+  # PyPI sdist replaces the former git pin; pyproject.toml tracks the same
+  # release.
+  diffusersFromPypi = pyPkgs.buildPythonPackage rec {
     pname = "diffusers";
-    version = "0.41.0.dev0";
+    version = "0.43.0";
     format = "pyproject";
-    src = fetchFromGitHub {
-      owner = "huggingface";
-      repo = "diffusers";
-      rev = "cc8644b447d8f11074d3df06d0ee0e3e7c91bf75";
-      hash = "sha256-fmYms6h5u0Er3wKOhd9EhnkNWxQAB2VnZzfH7E5PuN4=";
+    src = fetchPypi {
+      inherit pname version;
+      sha256 = "09b997c0e3ec775caf0604313613f7b64513dae1d54a9a083a4f2112072e539c";
     };
     nativeBuildInputs = [ pyPkgs.setuptools ];
     propagatedBuildInputs = with pyPkgs; [
@@ -157,8 +155,8 @@ let
     pythonImportsCheck = [ ];
   };
   resolvedDiffusers = pickDefault diffusersPackage
-                        diffusersFromGit diffusersFromGit
-                        diffusersFromGit diffusersFromGit;
+                        diffusersFromPypi diffusersFromPypi
+                        diffusersFromPypi diffusersFromPypi;
 
   # XPU-only wheel set: torch+xpu, torchvision+xpu, triton-xpu, Intel
   # runtime. Returned as a single-element list (one combined derivation

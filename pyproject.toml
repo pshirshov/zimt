@@ -12,8 +12,9 @@ license = { text = "MIT" }
 dependencies = [
   # torch, torchvision are backend-specific (xpu / cuda / rocm / cpu) and
   # pinned at the deployment layer (the Nix flake, or your venv).
-  # Qwen-Image 2.1 is not in the 0.40 stable release. Keep the Nix pin in sync.
-  "diffusers @ git+https://github.com/huggingface/diffusers.git@cc8644b447d8f11074d3df06d0ee0e3e7c91bf75",
+  # Qwen-Image 2.1, Krea 2 and Ideogram 4 need at least 0.43.0. Keep the Nix
+  # pin in sync.
+  "diffusers>=0.43.0",
   "transformers>=5.17,<6",
   "accelerate>=1.15",
   "huggingface_hub>=1.32,<2",
